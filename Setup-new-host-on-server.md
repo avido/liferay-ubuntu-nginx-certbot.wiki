@@ -1,5 +1,8 @@
 - Make sure dns is referring to correct ip
-- create non ssl nginx config (if it doesn't exists yet) (test if it works) [ [See boilerplate](https://github.com/avido/liferay-ubuntu-nginx-certbot/wiki/Boilerplate-nginx-non-ssl) ]
+- create non ssl nginx config (`/etc/nginx/sites-available/<domain>`) (if it doesn't exists yet) (test if it works) [ [See boilerplate](https://github.com/avido/liferay-ubuntu-nginx-certbot/wiki/Boilerplate-nginx-non-ssl) ]
+  - symlink the new config to enabled sites: `sudo ln -s /etc/nginx/sites-available/<domain> /etc/nginx/sites-enabled/`
+  - `sudo nginx -t`
+  - `sudo nginx -s reload`
 - create new ssl certificate for domain: `sudo certbot --nginx -d example.com -d www.example.com`
   - certbot asks if he needs to change the nginx config.. [yes]
     - make sure certbot doesn't alter '/etc/nginx/sites-enabled/default' 

@@ -1,4 +1,5 @@
-`server {
+```
+server {
 	listen 80;
 	listen [::]:80;
 	server_name <server_name>;
@@ -15,4 +16,5 @@
 		add_header Access-Control-Allow-Origin '*';
 		add_header Access-Control-Allow-Headers "Origin, X-Requested-With, Content-Type, Accept";
     }
-}`
+}
+```

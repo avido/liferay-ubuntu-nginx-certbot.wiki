@@ -3,6 +3,11 @@
 - create new ssl certificate for domain: `sudo certbot --nginx -d example.com -d www.example.com`
   - certbot asks if he needs to change the nginx config.. [yes]
     - make sure certbot doesn't alter '/etc/nginx/sites-enabled/default' 
+      - if it did change the default...:
+        - remove the server_name part
+        - remove the ssl part
+
+
 - update nginx config as certbot doesn't really do it the way we want to... [ [See boilerplate](https://github.com/avido/liferay-ubuntu-nginx-certbot/wiki/Boilerplate-nginx-ssl) ]
   - check /etc/letsencrypt/live for path to ssl certificates
 - test nginx `sudo nginx -t`

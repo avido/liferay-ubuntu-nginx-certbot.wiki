@@ -7,5 +7,9 @@
   - check /etc/letsencrypt/live for path to ssl certificates
 - test nginx `sudo nginx -t`
 - reload nginx `sudo nginx -s reload`
-
+- test all variants: 
+  - http://<domain>
+  - http://www.<domain>
+  - https://<domain>
+  - https://www.<domain>
 
